@@ -3,19 +3,19 @@
 
 추천 곡은...
 
-## 🎧 Lofi Rain (Instrumental)  
-> 아티스트: **LoFi Hip Hop**  
-> 앨범: _Lo-Fi Beats & Treats - Volume 1_  
+## 🎧 SAD!  
+> 아티스트: **XXXTENTACION**  
+> 앨범: _Unknown Album_  
 
-🔍 검색 키워드: `lofi+rain`  
-🌎 국가 스토어: `FR`
+🔍 검색 키워드: `instrumental+sad`  
+🌎 국가 스토어: `KR`
 
-[🔗 iTunes에서 보기](https://music.apple.com/fr/album/lofi-rain-instrumental/1458425011?i=1458425239&uo=4)  
-[▶️ 미리 듣기](https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d3/82/c5/d382c52e-cf1f-9bce-c0ed-5f8275b4502a/mzaf_17042829496390090352.plus.aac.p.m4a)
+[🔗 iTunes에서 보기](https://music.apple.com/kr/music-video/sad/1407067992?uo=4)  
 
-![앨범 아트워크](https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/36/a1/78/36a17861-b6af-2945-5a92-4a957da88ebe/3122.jpg/100x100bb.jpg)
 
-⏳ 업데이트 시간: 2026-12-10 06:39:56 (UTC)
+![앨범 아트워크](https://is1-ssl.mzstatic.com/image/thumb/Video125/v4/bb/72/9c/bb729cf4-3b0d-ec07-114e-316fa700ac2d/00842812108747_00001.crop.jpg/100x100bb.jpg)
+
+⏳ 업데이트 시간: 2026-12-10 23:53:32 (UTC)
 
 ---
 자동 업데이트 봇에 의해 관리됩니다.
