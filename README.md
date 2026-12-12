@@ -3,19 +3,19 @@
 
 추천 곡은...
 
-## 🎧 Night Ship  
-> 아티스트: **Yo-Sea**  
-> 앨범: _Late Night - EP_  
+## 🎧 Sign of the Times  
+> 아티스트: **Harry Styles**  
+> 앨범: _Harry Styles_  
 
-🔍 검색 키워드: `rnb+night`  
-🌎 국가 스토어: `JP`
+🔍 검색 키워드: `pop+sad`  
+🌎 국가 스토어: `FR`
 
-[🔗 iTunes에서 보기](https://music.apple.com/jp/album/night-ship/1493966352?i=1493966371&uo=4)  
-[▶️ 미리 듣기](https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/e3/90/88e390fe-a34f-ed00-6a31-ef96a22f5dfd/mzaf_9224729070900313619.plus.aac.p.m4a)
+[🔗 iTunes에서 보기](https://music.apple.com/fr/album/sign-of-the-times/1226034336?i=1226034393&uo=4)  
+[▶️ 미리 듣기](https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bd/58/37/bd5837c2-3b3b-5f32-c292-fc0af38f6ea6/mzaf_10433939766410649853.plus.aac.p.m4a)
 
-![앨범 아트워크](https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/f6/48/49/f6484949-b22a-cb25-dbe8-b4e0c8859bd2/dj.doaubhuu.jpg/100x100bb.jpg)
+![앨범 아트워크](https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3d/5e/aa/3d5eaaa3-9a86-c264-5cd5-7fac83f99a59/886446451978.jpg/100x100bb.jpg)
 
-⏳ 업데이트 시간: 2026-12-11 14:28:59 (UTC)
+⏳ 업데이트 시간: 2026-12-12 07:30:57 (UTC)
 
 ---
 자동 업데이트 봇에 의해 관리됩니다.
