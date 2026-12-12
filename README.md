@@ -3,19 +3,19 @@
 
 추천 곡은...
 
-## 🎧 Sign of the Times  
-> 아티스트: **Harry Styles**  
-> 앨범: _Harry Styles_  
+## 🎧 Summer Dusk and Memories  
+> 아티스트: **I LOVE BGM LAB**  
+> 앨범: _Deep Sleep Piano - 心身の緊張を優しくほどく睡眠用BGM_  
 
-🔍 검색 키워드: `pop+sad`  
-🌎 국가 스토어: `FR`
+🔍 검색 키워드: `instrumental+summer`  
+🌎 국가 스토어: `JP`
 
-[🔗 iTunes에서 보기](https://music.apple.com/fr/album/sign-of-the-times/1226034336?i=1226034393&uo=4)  
-[▶️ 미리 듣기](https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bd/58/37/bd5837c2-3b3b-5f32-c292-fc0af38f6ea6/mzaf_10433939766410649853.plus.aac.p.m4a)
+[🔗 iTunes에서 보기](https://music.apple.com/jp/album/summer-dusk-and-memories/6845018647?i=6845019347&uo=4)  
+[▶️ 미리 듣기](https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/05/26/3c/05263c25-f52d-6339-32cd-3148098e1388/mzaf_4471230348926388881.plus.aac.p.m4a)
 
-![앨범 아트워크](https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3d/5e/aa/3d5eaaa3-9a86-c264-5cd5-7fac83f99a59/886446451978.jpg/100x100bb.jpg)
+![앨범 아트워크](https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b1/a5/73/b1a57326-e260-d6ca-2c67-d79360c8221c/4550797475575_cover.png/100x100bb.jpg)
 
-⏳ 업데이트 시간: 2026-12-12 07:30:57 (UTC)
+⏳ 업데이트 시간: 2026-12-12 23:53:03 (UTC)
 
 ---
 자동 업데이트 봇에 의해 관리됩니다.
