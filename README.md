@@ -3,19 +3,19 @@
 
 추천 곡은...
 
-## 🎧 LoFi Night (feat. Plant)  
-> 아티스트: **Daniel Ordóñez**  
-> 앨범: _Take a Moment - EP_  
+## 🎧 Hope  
+> 아티스트: **DRKTMS & Milesikco**  
+> 앨범: _Before They Love Us_  
 
-🔍 검색 키워드: `lofi+night`  
+🔍 검색 키워드: `jazz+hope`  
 🌎 국가 스토어: `JP`
 
-[🔗 iTunes에서 보기](https://music.apple.com/jp/album/lofi-night-feat-plant/1556780574?i=1556780578&uo=4)  
-[▶️ 미리 듣기](https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/d8/36/d5/d836d5b6-20a5-815c-3684-47acc6563d62/mzaf_83500099423595187.plus.aac.p.m4a)
+[🔗 iTunes에서 보기](https://music.apple.com/jp/album/hope/1587373079?i=1587373483&uo=4)  
+[▶️ 미리 듣기](https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1d/ea/38/1dea3855-0966-329b-a2a6-c00e7e34cb35/mzaf_1664432331007515637.plus.aac.p.m4a)
 
-![앨범 아트워크](https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/62/5c/87/625c87d9-ebf1-92bd-ffb2-6f16fecb7b71/artwork.jpg/100x100bb.jpg)
+![앨범 아트워크](https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b8/b4/56/b8b45668-f16f-b4ca-95cf-9584d4a1a867/5056495285854_1.jpg/100x100bb.jpg)
 
-⏳ 업데이트 시간: 2026-12-13 12:44:45 (UTC)
+⏳ 업데이트 시간: 2026-12-14 04:15:53 (UTC)
 
 ---
 자동 업데이트 봇에 의해 관리됩니다.
