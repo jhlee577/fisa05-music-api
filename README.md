@@ -3,19 +3,19 @@
 
 추천 곡은...
 
-## 🎧 Black Summer  
-> 아티스트: **Red Hot Chili Peppers**  
-> 앨범: _Unlimited Love_  
+## 🎧 Acoustic Love  
+> 아티스트: **Joonie**  
+> 앨범: _Acoustic Love_  
 
-🔍 검색 키워드: `ballad+summer`  
-🌎 국가 스토어: `DE`
+🔍 검색 키워드: `acoustic+love`  
+🌎 국가 스토어: `FR`
 
-[🔗 iTunes에서 보기](https://music.apple.com/de/album/black-summer/1608013512?i=1608013513&uo=4)  
-[▶️ 미리 듣기](https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/70/37/03/703703b4-49ae-395b-f351-5d40882d1c8c/mzaf_2012844397394830132.plus.aac.p.m4a)
+[🔗 iTunes에서 보기](https://music.apple.com/fr/album/acoustic-love/1716789992?i=1716789998&uo=4)  
+[▶️ 미리 듣기](https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/45/c4/6645c4ef-12d4-5af0-6778-1bb5391f2bbd/mzaf_14733585932061082123.plus.aac.p.m4a)
 
-![앨범 아트워크](https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/6a/f5/6b/6af56b1d-1cc8-68e8-a428-5caccf20e69a/093624880639.jpg/100x100bb.jpg)
+![앨범 아트워크](https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/53/9c/4d/539c4d0a-20f4-1129-054c-7987b2967b2a/artwork.jpg/100x100bb.jpg)
 
-⏳ 업데이트 시간: 2026-12-20 00:42:41 (UTC)
+⏳ 업데이트 시간: 2026-12-20 05:58:34 (UTC)
 
 ---
 자동 업데이트 봇에 의해 관리됩니다.
