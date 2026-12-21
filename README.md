@@ -3,19 +3,19 @@
 
 추천 곡은...
 
-## 🎧 Rock Dream  
-> 아티스트: **Future Change Consciousness**  
-> 앨범: _Dark Future_  
+## 🎧 Acoustic Rain - Part One  
+> 아티스트: **Richard Durrant**  
+> 앨범: _Thunder, Lightening & Rain_  
 
-🔍 검색 키워드: `rock+dream`  
+🔍 검색 키워드: `acoustic+rain`  
 🌎 국가 스토어: `US`
 
-[🔗 iTunes에서 보기](https://music.apple.com/us/album/rock-dream/1596347367?i=1596347706&uo=4)  
-[▶️ 미리 듣기](https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f6/75/dd/f675dd50-cad1-7477-b169-af60f328b9f4/mzaf_2221870735626637991.plus.aac.p.m4a)
+[🔗 iTunes에서 보기](https://music.apple.com/us/album/acoustic-rain-part-one/256538631?i=256538643&uo=4)  
+[▶️ 미리 듣기](https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/0f/e4/c4/0fe4c4d5-5ad7-7176-1c7d-3e4f6afc8360/mzaf_16974299206669925599.plus.aac.p.m4a)
 
-![앨범 아트워크](https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/fe/55/3e/fe553eb7-aa96-196e-2d2b-12c389a06664/bigup13292809.jpg/100x100bb.jpg)
+![앨범 아트워크](https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/cf/7f/82/cf7f8245-fc4a-f52e-4cfa-22a4fec0fc85/829410258876.jpg/100x100bb.jpg)
 
-⏳ 업데이트 시간: 2026-12-20 21:19:39 (UTC)
+⏳ 업데이트 시간: 2026-12-21 01:01:18 (UTC)
 
 ---
 자동 업데이트 봇에 의해 관리됩니다.
