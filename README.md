@@ -3,19 +3,19 @@
 
 추천 곡은...
 
-## 🎧 Rain  
-> 아티스트: **SIRUP**  
-> 앨범: _FEEL GOOD_  
+## 🎧 Summer  
+> 아티스트: **Oliver Jensen**  
+> 앨범: _Lofi Summer_  
 
-🔍 검색 키워드: `kpop+rain`  
+🔍 검색 키워드: `lofi+summer`  
 🌎 국가 스토어: `JP`
 
-[🔗 iTunes에서 보기](https://music.apple.com/jp/album/rain/1459412495?i=1459412507&uo=4)  
-[▶️ 미리 듣기](https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/87/cb/b487cb5d-04a4-97d8-f58d-1c2a59474238/mzaf_15420988721003935755.plus.aac.p.m4a)
+[🔗 iTunes에서 보기](https://music.apple.com/jp/album/summer/1624125499?i=1624125503&uo=4)  
+[▶️ 미리 듣기](https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/b1/2e/b6/b12eb6dd-082c-2d58-945c-88f57a94dba9/mzaf_2470973167093004022.plus.aac.p.m4a)
 
-![앨범 아트워크](https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/20/3e/53/203e53d0-da9d-2a6b-a57a-45b18b07f8a0/ANTCD-31757.jpg/100x100bb.jpg)
+![앨범 아트워크](https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/13/d9/fe/13d9fe3d-5954-d424-54c0-1bc1046792c8/artwork.jpg/100x100bb.jpg)
 
-⏳ 업데이트 시간: 2026-12-25 19:39:16 (UTC)
+⏳ 업데이트 시간: 2026-12-25 23:47:59 (UTC)
 
 ---
 자동 업데이트 봇에 의해 관리됩니다.
