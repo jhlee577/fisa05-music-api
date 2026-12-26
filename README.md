@@ -3,19 +3,19 @@
 
 추천 곡은...
 
-## 🎧 ポプサマ  
-> 아티스트: **3JUICY**  
-> 앨범: _ポプサマ - Single_  
+## 🎧 Summer  
+> 아티스트: **Marshmello**  
+> 앨범: _Unknown Album_  
 
-🔍 검색 키워드: `pop+summer`  
-🌎 국가 스토어: `DE`
+🔍 검색 키워드: `jazz+summer`  
+🌎 국가 스토어: `FR`
 
-[🔗 iTunes에서 보기](https://music.apple.com/de/album/%E3%83%9D%E3%83%97%E3%82%B5%E3%83%9E/1731977426?i=1731977427&uo=4)  
-[▶️ 미리 듣기](https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/56/15/d7/5615d7f0-9f26-bb6e-87a6-1f6fc6e0543c/mzaf_16077095420132362885.plus.aac.p.m4a)
+[🔗 iTunes에서 보기](https://music.apple.com/fr/music-video/summer/1211720349?uo=4)  
+[▶️ 미리 듣기](https://video-ssl.itunes.apple.com/itunes-assets/Video125/v4/93/4c/72/934c727b-2a04-b4e5-4e07-5fa1826fb87a/mzvf_5761377996495456425.640x240.h264lc.U.p.m4v)
 
-![앨범 아트워크](https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/43/b2/0f/43b20fda-fc06-e553-e267-18c609ed70c0/bigup13775275.jpg/100x100bb.jpg)
+![앨범 아트워크](https://is1-ssl.mzstatic.com/image/thumb/Video118/v4/49/1a/e6/491ae603-69a1-5eba-3fb7-fef4d91c2388/dj.zckxwdtr.jpg/100x100bb.jpg)
 
-⏳ 업데이트 시간: 2026-12-26 17:57:21 (UTC)
+⏳ 업데이트 시간: 2026-12-26 21:39:02 (UTC)
 
 ---
 자동 업데이트 봇에 의해 관리됩니다.
