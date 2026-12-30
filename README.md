@@ -3,19 +3,19 @@
 
 추천 곡은...
 
-## 🎧 サッド  
-> 아티스트: **マルーン5**  
-> 앨범: _Overexposed_  
+## 🎧 Summer  
+> 아티스트: **Yinoluu**  
+> 앨범: _Nostalgic_  
 
-🔍 검색 키워드: `rock+sad`  
+🔍 검색 키워드: `instrumental+summer`  
 🌎 국가 스토어: `JP`
 
-[🔗 iTunes에서 보기](https://music.apple.com/jp/album/%E3%82%B5%E3%83%83%E3%83%89/1440806722?i=1440806930&uo=4)  
-[▶️ 미리 듣기](https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d0/5c/66/d05c666f-a472-4cc0-ecd0-0ac8267a7a75/mzaf_6392591601009737102.plus.aac.p.m4a)
+[🔗 iTunes에서 보기](https://music.apple.com/jp/album/summer/1688497670?i=1688497684&uo=4)  
+[▶️ 미리 듣기](https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/e8/79/fee879ef-17a0-f025-aa98-b29ee48fd4bb/mzaf_17937056343623241749.plus.aac.p.m4a)
 
-![앨범 아트워크](https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c5/66/df/c566df31-6c90-4586-ecfb-55b6f9fa739b/12UMGIM26179.rgb.jpg/100x100bb.jpg)
+![앨범 아트워크](https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/80/bf/28/80bf28ba-dedb-594b-9daa-c6473009c0ce/757572946037.jpg/100x100bb.jpg)
 
-⏳ 업데이트 시간: 2026-12-30 07:44:48 (UTC)
+⏳ 업데이트 시간: 2026-12-30 15:54:36 (UTC)
 
 ---
 자동 업데이트 봇에 의해 관리됩니다.
